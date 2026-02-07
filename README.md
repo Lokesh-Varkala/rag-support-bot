@@ -59,3 +59,5 @@ API tested using:
 - LLM answer generation layer
 - Metadata filtering
 - UI frontend
+Project submission for RAG guided assignment.
+
